@@ -1,0 +1,20 @@
+# CLion 配置文件（自动生成，无需提交）
+.idea/
+cmake-build-*/
+*.iml
+*.iws
+*.ipr
+
+# C++ 编译产物（运行时生成，无需提交）
+*.o
+*.out
+*.exe
+*.so
+*.dll
+*.lib
+*.a
+
+# 系统临时文件
+*.tmp
+*.log
+.DS_Store

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package>
+    <!-- 项目名称，与仓库/项目根目录一致 -->
+    <name>el-gamal-client</name>
+    <!-- 版本号，可自定义 -->
+    <version>1.0.0</version>
+    <!-- 项目描述 -->
+    <description>ElGamal 加密算法客户端实现 - 第三次作业</description>
+    <!-- 作者信息，替换成你的名字/学号 -->
+    <author>你的姓名</author>
+    <!-- 开源协议，默认 MIT 即可 -->
+    <license>MIT</license>
+    <!-- 编程语言 -->
+    <language>C++20</language>
+</package>
